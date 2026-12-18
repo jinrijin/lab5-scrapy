@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Scrapy 运行缓存与日志
+.scrapy/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
